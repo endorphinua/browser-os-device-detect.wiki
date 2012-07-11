@@ -1,10 +1,11 @@
-Changelog:
+ 
+# Changelog:
 
-# v 1.0.2:
+## v 1.0.2:
 	device support:
 		- Motorola
 		- BenQ
-# v 1.0.1:
+## v 1.0.1:
 	browser support:
 		- Mozilla Firefox
 		- Google Chrome
