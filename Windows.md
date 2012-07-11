@@ -1,3 +1,5 @@
+![Windows](http://dl.dropbox.com/u/58987047/Icons/windows.png)
+
 Supported detection this Windows Family OS:
 * Windows 95
 * Windows 98
