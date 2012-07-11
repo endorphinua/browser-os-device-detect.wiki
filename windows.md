@@ -1,0 +1,11 @@
+Supported detection this OS:
+* Windows 95
+* Windows 98
+* Windows 2000
+* Windows ME
+* Windows CE
+* Windows XP
+* Windows Server 2003
+* Windows 7
+* Windows 8
+* Windows Phone
