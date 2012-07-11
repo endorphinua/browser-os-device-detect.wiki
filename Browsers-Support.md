@@ -1,1 +1,1 @@
-* Mozilla Firefox ![Mozilla Firefox](https://dl-web.dropbox.com/get/Public/firefox.png?w=77a1987d)
+![Mozilla Firefox](https://dl-web.dropbox.com/get/Public/firefox.png?w=77a1987d) ![Google Chrome](https://dl-web.dropbox.com/get/Public/chrome.png?w=e09b5ab4)
