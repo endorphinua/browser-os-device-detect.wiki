@@ -2,7 +2,7 @@
 # Changelog:
 
 ## v 1.0.2:
-	device support:
+	### device support:
 		- Motorola
 		- BenQ
 ## v 1.0.1:
