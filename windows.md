@@ -1,4 +1,4 @@
-Supported detection this OS:
+Supported detection this Windows Family OS:
 * Windows 95
 * Windows 98
 * Windows 2000
