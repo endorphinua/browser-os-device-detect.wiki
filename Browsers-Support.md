@@ -2,5 +2,5 @@ Browsers:
 ## Popular
 [![Mozilla Firefox](http://dl.dropbox.com/u/58987047/firefox.png)](http://www.mozilla.org/en-US/firefox/new/) [![Google Chrome](http://dl.dropbox.com/u/58987047/chrome.png)](https://www.google.com/chrome/) [![Chromium](http://dl.dropbox.com/u/58987047/chromium.png)](http://www.chromium.org/Home) [![Opera](http://dl.dropbox.com/u/58987047/opera.png)](http://www.opera.com/) [![Safari](http://dl.dropbox.com/u/58987047/Safari.png)](http://www.apple.com/safari/)
 ## Else
-[![Aurora](http://dl.dropbox.com/u/58987047/aurora.png)](http://www.mozilla.org/en-US/firefox/aurora/) [![Dooble](http://dl.dropbox.com/u/58987047/dooble.png)](http://dooble.sourceforge.net/) [![Midori](http://dl.dropbox.com/u/58987047/Icons/midori.png)](http://twotoasts.de/index.php/midori/) [![Rekonq](http://dl.dropbox.com/u/58987047/Icons/rekonq.png)](http://rekonq.kde.org/)
+[![Aurora](http://dl.dropbox.com/u/58987047/aurora.png)](http://www.mozilla.org/en-US/firefox/aurora/) [![Dooble](http://dl.dropbox.com/u/58987047/dooble.png)](http://dooble.sourceforge.net/) [![Midori](http://dl.dropbox.com/u/58987047/Icons/midori.png)](http://twotoasts.de/index.php/midori/) [![Rekonq](http://dl.dropbox.com/u/58987047/Icons/rekonq.png)](http://rekonq.kde.org/) [![http://dl.dropbox.com/u/58987047/Icons/epiphany.png](Epiphany)](http://projects.gnome.org/epiphany/)
 
