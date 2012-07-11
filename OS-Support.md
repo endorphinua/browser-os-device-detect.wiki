@@ -1,1 +1,1 @@
-[![iOS](http://dl.dropbox.com/u/58987047/Icons/ios.png)](http://www.apple.com/ru/ios//) [![Ubuntu](http://dl.dropbox.com/u/58987047/Icons/ubuntu.png)](http://www.ubuntu.com/)
+[![iOS](http://dl.dropbox.com/u/58987047/Icons/ios.png)](http://www.apple.com/ru/ios//) [![Ubuntu](http://dl.dropbox.com/u/58987047/Icons/ubuntu.png)](http://www.ubuntu.com/) [![Lunux](http://dl.dropbox.com/u/58987047/Icons/linux.png)](https://www.linux.com/)
