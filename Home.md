@@ -1,0 +1,1 @@
+Welcome to the PHP-detect-os-browser-and-device wiki!
