@@ -1,1 +1,1 @@
-![Mozilla Firefox](https://www.dropbox.com/s/smnigosrwkwf5yx/firefox.png)
+![Mozilla Firefox](https://dl-web.dropbox.com/get/Public/firefox.png?w=77a1987d)
