@@ -1,6 +1,6 @@
  
 # Changelog:
-## v 1.0.4 (RELEASE DATE 12.07.2012):
+## v 1.0.4 (12.07.2012):
 ### os support:
 	- Symbian
 	- Android
@@ -31,7 +31,7 @@
 	- BeOS
 	- DragonFly BSD
 
-## v 1.0.3 (RELEASE DATE 11.07.2012):
+## v 1.0.3 (11.07.2012):
 ### os support:
 	- iOS
 	- Linux
