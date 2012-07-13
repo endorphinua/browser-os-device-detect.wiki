@@ -10,6 +10,7 @@ Release date: 13.07.2012
 	- detection of Windows Phone OS
 ## added:
 **os support:**
+
 	- HP-UX
 	- IRIX
 	- Joli OS
