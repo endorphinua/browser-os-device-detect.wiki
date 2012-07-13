@@ -8,7 +8,7 @@ Release date: 13.07.2012
 	- detection of Symbian OS
 	- detection of Windows ME OS
 	- detection of Windows Phone OS
-## added:
+### added:
 **OS support:**
 
 	- HP-UX
