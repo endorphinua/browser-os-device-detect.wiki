@@ -9,7 +9,7 @@ Release date: 13.07.2012
 	- detection of Windows ME OS
 	- detection of Windows Phone OS
 ## added:
-**os support:**
+**OS support:**
 
 	- HP-UX
 	- IRIX
@@ -26,6 +26,11 @@ Release date: 13.07.2012
 	- Tizen
 	- webOS
 	- Windows Mobile
+
+**device support:**
+
+	- Sony Playstation
+	- PSP
 
 ## v 1.0.4:
 Release date: 12.07.2012
