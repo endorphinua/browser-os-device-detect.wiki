@@ -2,13 +2,29 @@
 # Changelog:
 ## v 1.0.5:
 Release date: 13.07.2012
-### fixed:
+## fixed:
 	- detection of Nokia devices
 	- detection of BlackBerry devices
 	- detection of Symbian OS
 	- detection of Windows ME OS
 	- detection of Windows Phone OS
-### added:
+## added:
+### os support:
+	- HP-UX
+	- IRIX
+	- Joli OS
+	- Nintendo Wii
+	- Open BSD
+	- Mac OS X 10.8 Mountain Lion
+	- Palm OS
+	- PClinuxOS
+	- RIM OS
+	- RIM Tablet OS
+	- Solaris
+	- Syllable
+	- Tizen
+	- webOS
+	- Windows Mobile
 
 ## v 1.0.4:
 Release date: 12.07.2012
