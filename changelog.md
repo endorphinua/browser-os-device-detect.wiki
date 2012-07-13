@@ -1,6 +1,6 @@
  
 # Changelog:
-## v 1.0.5:
+# v 1.0.5:
 Release date: 13.07.2012
 ## fixed:
 	- detection of Nokia devices
