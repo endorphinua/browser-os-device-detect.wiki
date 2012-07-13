@@ -1,5 +1,12 @@
  
 # Changelog:
+## v 1.0.5:
+### fixed:
+	- detection of Nokia devices
+	- detection of BlackBerry devices
+	- detection of Symbian OS
+	- detection of Windows ME OS
+	- detection of Windows Phone OS
 ## v 1.0.4:
 Release date: 12.07.2012
 ### os support:
