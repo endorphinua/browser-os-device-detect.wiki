@@ -1,5 +1,28 @@
  
 # Changelog:
+## v 1.0.6: 
+	### fixed:
+	- detection of iOS OS
+	### added:
+**OS support:**
+		- J2ME
+**Browsers support:**
+		- Opera Mobile
+**Device support:**
+		- Google Nexus One
+		- Google Ion
+		- Google Nexus S
+		- Google Nexus S 4G
+		- iPod
+		- LG
+		- LG Viewty
+		- LG Pop
+		- LG dLite
+		- LG Expo
+		- LG Mini
+		- LG Crystal
+		- LG Eigen
+		- LG Layla
 ## v 1.0.5:
 Release date: 13.07.2012
 ### fixed:
