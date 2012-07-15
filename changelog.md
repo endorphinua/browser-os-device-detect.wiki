@@ -8,11 +8,11 @@
 
 	- J2ME
 
-**Browsers support:**
+**browsers support:**
 
 	- Opera Mobile
 
-**Device support:**
+**device support:**
 
 	- Google Nexus One
 	- Google Ion
