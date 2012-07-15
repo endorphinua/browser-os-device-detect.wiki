@@ -1,6 +1,8 @@
  
 # Changelog:
 ## v 1.0.6: 
+Release date: 15.07.2012
+
 ### fixed:
 	- detection of iOS OS
 ### added:
