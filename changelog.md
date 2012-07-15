@@ -6,8 +6,10 @@
 ### added:
 **OS support:**
 		- J2ME
+
 **Browsers support:**
 		- Opera Mobile
+
 **Device support:**
 		- Google Nexus One
 		- Google Ion
