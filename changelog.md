@@ -1,9 +1,9 @@
  
 # Changelog:
 ## v 1.0.6: 
-	### fixed:
+### fixed:
 	- detection of iOS OS
-	### added:
+### added:
 **OS support:**
 		- J2ME
 **Browsers support:**
