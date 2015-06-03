@@ -1,1 +1,1 @@
-null
+This method returns an USER AGENT string what was parsed
